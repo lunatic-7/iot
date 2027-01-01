@@ -11,7 +11,8 @@
 ## Circuit
 ![Blinking LED](images/circuit.jpg)
 
-1. Connect jumper wire one side to any GPIO, here GPIO15 and other side with LED long leg2. Connect short leg of LED with resistior and resistor other end with GND
+1. Connect jumper wire one side to any GPIO, here GPIO15 and other side with LED long leg
+2. Connect short leg of LED with resistior and resistor other end with GND
 
 ## Source Code
 
