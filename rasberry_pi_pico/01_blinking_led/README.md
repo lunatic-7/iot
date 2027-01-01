@@ -1,5 +1,5 @@
 ## Objective
-- Simply create a blinking LED from LED pin
+- Create a blinking LED
 
 ## Components Used
 - Breadboard
