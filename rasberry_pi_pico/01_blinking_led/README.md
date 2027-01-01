@@ -35,16 +35,16 @@ while True:
 - Always connect short end of LED with resistor and long end with input
 - Resistor is impotant bc, without it LED will burn eg: 
 
-$$
+```
 (Without resistor)
 I = V / R
 I = 3.3 / 1 = 3.3A
 Where LED can handle about 20mA
-$$
+```
 
-$$
+```
 (With Resistor)
 I = V / R
 I = 3.3 / 220 = 0.015A = 15mA
 It Works fine
-$$
+```
