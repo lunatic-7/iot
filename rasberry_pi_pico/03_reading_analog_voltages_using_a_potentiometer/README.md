@@ -8,7 +8,7 @@ To Get Varibale voltage from potentiometer and read its input using rasberry pi 
 - Jumper Wires
 
 ## Circuit
-![ADC Potentiometer Circuit](images/circuit.jpg)
+![ADC Potentiometer Circuit](images/circuit.jpeg)
 
 - We have used pin no. 36 as it is 3.3V output pin to supply voltage to potentiometer, connected one leg (right/left) of potentiometer with it
 - Then other (left/right) leg with ground
